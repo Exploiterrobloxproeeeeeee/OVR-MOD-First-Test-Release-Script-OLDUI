@@ -1,0 +1,37 @@
+local Scripts = {
+
+ {Name = "Popup", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/PopUpFixButtonXFix/refs/heads/main/qwe"},
+
+ {Name = "OVR/Mod Spawn Menu", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/old-ui/refs/heads/main/qwe"},
+
+ {Name = "LoadCustomMap", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/LoadCustomOVRModMap/refs/heads/main/qwe"},
+
+ {Name = "NotifierButtons", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/NotifierButtons/refs/heads/main/qwe"},
+
+ {Name = "GmodPhysicsTogglePatch1", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/GmodPhysicsTogglePatch1/refs/heads/main/qwe"},
+
+ {Name = "GmodResizerTogglePatch1", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/GmodResizerTogglePatch1/refs/heads/main/qwe"},
+
+ {Name = "ConstraintsFix2Patch1", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/ConstraintsFix2Patch1/refs/heads/main/qwe"},
+
+ {Name = "Bullet Trails", URL = "https://raw.githubusercontent.com/Exploiterrobloxproeeeeeee/Custom-Bullet-Trails/refs/heads/main/qwe"},
+
+}
+
+
+
+-- Instantly run all scripts when executed
+
+for _, data in pairs(Scripts) do
+
+    task.spawn(function()
+
+        pcall(function()
+
+            loadstring(game:HttpGet(data.URL))()
+
+        end)
+
+    end)
+
+end
